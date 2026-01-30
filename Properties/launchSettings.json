@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "pomodoro-csharp": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

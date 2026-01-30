@@ -43,7 +43,7 @@ O projeto simula o ciclo clássico do Pomodoro:
 docker build -t pomodoro .
 docker run --rm -it pomodoro\
 ```
-⚠️ Como se trata de uma aplicação de console interativa, o uso do terminal (-it) é o modo correto de execução.
+Como se trata de uma aplicação de console interativa, o uso do terminal (-it) é o modo correto de execução.
 
 ## Executando sem Docker
 
@@ -54,7 +54,7 @@ dotnet run
 ```
 ---
 
-## 📝 Observações
+## Observações
 
 - O projeto foi pensado para estudo e prática de POO, não como produto final.
 - A interface é propositalmente simples (console).
